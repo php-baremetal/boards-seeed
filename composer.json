@@ -1,0 +1,13 @@
+{
+  "name": "php-baremetal/boards-seeed",
+  "description": "Board files of the Seeed Studio XIAO boards for php-baremetal: chip, memory, console, pin names and the on-board peripherals with their pins.",
+  "type": "bm-boards",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Gianfrancesco Aurecchia",
+      "email": "gianfri@php-baremetal.com"
+    }
+  ],
+  "require": {}
+}

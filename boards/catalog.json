@@ -1,0 +1,8 @@
+{
+    "esp32": {
+        "seeed-xiao-esp32s3": {
+            "docs": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+            "photo": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3.jpg"
+        }
+    }
+}
